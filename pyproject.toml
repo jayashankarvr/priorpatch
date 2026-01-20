@@ -30,7 +30,7 @@ keywords = ["forensics", "image-analysis", "deepfake-detection", "signal-process
 requires-python = ">=3.8"
 dependencies = [
     "numpy>=1.21.0,<2.0.0",
-    "Pillow>=9.0.0,<11.0.0",
+    "Pillow>=9.0.0,<12.0.0",
     "matplotlib>=3.5.0,<4.0.0",
     "scipy>=1.7.0,<2.0.0",
     "tqdm>=4.65.0,<5.0.0",
